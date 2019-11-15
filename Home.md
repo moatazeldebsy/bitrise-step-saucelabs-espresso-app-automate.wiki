@@ -1,4 +1,7 @@
-# How Do I ?
+# Bitrise Step for Sauce Labs Integration
+
+Sauce Labs offers the ability to run tests using a native framework such as Espresso on virtual devices using the Sauce Runner for Virtual Devices.
+
 
 ## What is Bitrise?
 [Bitrise](bitrise.io) is a Continuous Integration and Delivery (CI/CD) Platform as a Service (PaaS) with the main focus on mobile app development (iOS, Android, Xamarin, …). It is a collection of tools and services to help you with the development and automation of your software projects.
