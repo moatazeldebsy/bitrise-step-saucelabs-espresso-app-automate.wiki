@@ -1,5 +1,7 @@
 # Bitrise Step for Sauce Labs Integration
 
+![](https://media.licdn.com/dms/image/C4E12AQGpRIYKpwYddQ/article-cover_image-shrink_600_2000/0?e=1579132800&v=beta&t=4ivlcKfdDwpUSMR3ttDy6HLlmNak4SOd4O5utAQtPNw)
+
 Sauce Labs offers the ability to run tests using a native framework such as Espresso on virtual devices using the Sauce Runner for Virtual Devices.
 
 
@@ -70,7 +72,7 @@ But with the step, all that you need is to add the step in your workflow and sel
 1. You can click `CTRL + S` to save the changes or you can click on `Save` button above the Workflow (if you create one step by mistake before saving you can discard the changes)
 1. Between `Android Unit Test` Step and `Deploy` Step I will add a new step for UI testing, Click on `+` button and a right side menu will be displayed with a different type of steps and configuration
 1. In the search textbox we will type UI and from the search result will click on `Android Build for UI Testing` (this step to build the `Test apk` from our `espresso` test cases and added it in the correct path)
-1. We will need to add two values only `Module = app` and `Variant = debug` and click `Save` button
+1. We will need to add two values only `Module = app` and `Variant = debug` and click the `Save` button
 1. After this step, we will need to add a new one to run the test on a virtual device on SauceLabs
 1. Click on `+` again and search about `SauceLabs` and click `Add`
 1. We need to configure the step now with the following values:
