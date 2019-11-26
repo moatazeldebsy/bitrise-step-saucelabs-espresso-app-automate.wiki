@@ -77,8 +77,8 @@ But with the step, all that you need is to add the step in your workflow and sel
 1. Click on `+` again and search about `SauceLabs` and click `Add`
 1. We need to configure the step now with the following values:
 
-* **SauceLabs username**: you need to add a new Secret Environment Variable (`SAUCE_USERNAME`) in the Secrets tab and add your SauceLabs username. 
-* **SauceLabs Access Key**: you need to add a new Secret Environment Variable (`SAUCE_ACCESS_KEY`) in the Secrets tab and add your SauceLabs access key. 
+* **SauceLabs username**: you need to add a new Secret Environment Variable (`SAUCELABS_USERNAME`) in the Secrets tab and add your SauceLabs username. 
+* **SauceLabs Access Key**: you need to add a new Secret Environment Variable (`SAUCELABS_ACCESS_KEY`) in the Secrets tab and add your SauceLabs access key. 
 * In `Test Automation Options`:
  * **Device List**: `"deviceName=Google Pixel GoogleAPI Emulator,platformVersion=7.0"`
  * **SauceLabs Data Center**: `eu-central-1`
