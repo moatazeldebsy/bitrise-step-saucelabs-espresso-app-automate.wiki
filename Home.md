@@ -97,3 +97,8 @@ You will notice in the log screen during the build steps for assembling the app 
 
 After the build finished successfully you can navigate to the SauceLabs and check the UI tests with logs, videos, and detailed information. 
 By default, you will get a notification by email from Bitrise about the build status.
+
+**Upcoming feature**
+- Include/Exclude Tests
+- Run-on multiple devices
+- Run with Sauce Labs tunnel 
